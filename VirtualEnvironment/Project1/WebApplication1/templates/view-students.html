@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+</head>
+<body>
+    <h1>Total Student's Who Fill The Examination Form</h1>
+    <table>
+        <tr>
+            <th>Roll number</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Section</th>
+            <th>Semester</th>
+        </tr>
+        {% for student in S1 %}
+        <tr>
+            <td>{{student.rollno}}</td>
+            <td>{{student.name}}</td>
+            <td>{{student.age}}</td>
+            <td>{{student.section}}</td>
+            <td>{{student.sem}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+</body>
+</html

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examination Form</title>
+</head>
+<body>
+    <h1>Examination Form Fill</h1>
+    <form action="http://localhost:8000/WebApplication1/Insert-Students" method="post">
+        {% csrf_token %}
+        Enter Your Roll Number:<input type="number" name="num1" required autocomplete="off">
+        Enter Your Name:<input type="text" name="num2" required autocomplete="off">
+        Enter Your Age:<input type="number" name="num3" required autocomplete="off">
+        Enter Your Section:<input type="text" name="num4" required autocomplete="off">
+        Enter Your Semester:<input type="number" name="num5" required autocomplete="off">
+        <input type="submit" value="Fill">
+    </form>  
+</body>
+</html>
